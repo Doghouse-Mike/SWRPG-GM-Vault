@@ -1,5 +1,5 @@
 ---
-title: GM Vault
+title: SWRPG GM Vault
 ---
 The rules and gear of the [[Star Wars RPG (FFG) Wiki|Star Wars RPG (FFG) wiki]] and the planets and species of [Wookieepedia](https://starwars.fandom.com) in one vault.
 
